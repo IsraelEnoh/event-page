@@ -1,0 +1,78 @@
+.header{
+    color: white;
+    background-color: rgb(40, 175, 50);
+    padding-top: 1px;
+    padding-bottom: 13px;
+}
+
+.header h1{
+    margin-left: 30%;
+}
+
+.header p{
+    margin-left: 36%
+}
+
+.menu{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.816);
+    word-spacing: 40px;
+    height: 30px;
+    padding-top: 0.5%;
+}
+
+.menu p{
+    margin-top: 0%;
+    margin-left: 36%;
+    font-weight: bolder;
+}
+
+body{
+    background-color: rgb(235 236 237);
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.event{
+    background-color: white;
+    padding: 10px;
+    border: 20px solid white;
+    margin: 10px;
+    border-radius: 7.5px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.105);
+}
+
+
+.about{
+    margin-left: 18%;
+    margin-right: 18%;
+}
+.about h2{
+    color: rgb(0, 81, 255);
+}
+
+.schedule{
+    background-color: white;
+    padding: 10px;
+    border: 20px solid white;
+    margin: 10px;
+    border-radius: 7.5px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.105);
+}
+table{
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+}
+
+th{
+    background-color: rgba(128, 128, 128, 0.571);   
+    padding: 5px 0px 5px 6px;
+}
+
+td{
+    padding: 5px 0px 5px 6px;
+}
+
+.a{
+    background-color: rgba(199, 199, 199, 0.552);
+}
